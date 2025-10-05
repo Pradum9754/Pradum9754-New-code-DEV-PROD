@@ -1,0 +1,4 @@
+
+variable "child-stg-v" {
+  
+}
